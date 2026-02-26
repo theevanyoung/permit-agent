@@ -1,0 +1,27 @@
+{
+  "targets": [
+    {
+      "permit_id": "233261",
+      "name": "Mt. Hood Wilderness",
+      "dates": ["2026-07-15", "2026-07-16"],
+      "party_size": 2,
+      "release_time": "07:00",
+      "release_timezone": "America/Los_Angeles"
+    },
+    {
+      "permit_id": "445859",
+      "name": "Enchantments Core Zone",
+      "dates": ["2026-08-01", "2026-08-02", "2026-08-03"],
+      "party_size": 3,
+      "release_time": "07:00",
+      "release_timezone": "America/Los_Angeles"
+    }
+  ],
+  "pushover": {
+    "user_key": "",
+    "api_token": ""
+  },
+  "aggressive_window_minutes": 10,
+  "relaxed_interval_seconds": 300,
+  "aggressive_interval_ms": 500
+}
